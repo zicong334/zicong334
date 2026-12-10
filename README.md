@@ -33,8 +33,3 @@ substrate to domain applications to research tooling:
   with P50/P95/P99, not a slide.
 - **Reproducibility** — fully pinned dependencies, artifacts bound to `git_sha`,
   one-command acceptance gates, public-history hygiene enforced in CI.
-
----
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zicong334&show_icons=true&hide_rank=true" alt="GitHub stats" height="150"/>
-</p>
